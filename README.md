@@ -1,5 +1,4 @@
-# Explainable-FedGNN-Anti-Money-Laundering-Blockchain
-Explainable Federated Graph Neural Network Framework for Blockchain-Auditable Anti-Money Laundering Detection in Financial Transaction Systems
+
 
 # Explainable Federated Graph Neural Network for AML Detection
 
